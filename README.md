@@ -1,5 +1,3 @@
-Contact: [contact@realspap.com](mailto:contact@realspap.com)
-
 <img src="https://raw.githubusercontent.com/RealSpap/realspap.github.io/main/assets/grip.jpg" width="80" align="left">
 
 ## RealSpap
